@@ -74,11 +74,11 @@ definition title 용어에 대한 타이틀
 ```
 
 <dl>
-  <dt>latte</dt>
+  <dt>라떼</dt>
   <dd>커피에 우유를 넣은 차</dd>
-  <dt>latte</dt>
+  <dt>라뗴</dt>
   <dd>커피에 우유를 넣은 차</dd>
-  <dt>latte</dt>
+  <dt>라떼</dt>
   <dd>커피에 우유를 넣은 차</dd>
 </dl>
 ```
