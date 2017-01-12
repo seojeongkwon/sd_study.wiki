@@ -62,7 +62,6 @@ ul과 li 태그사이에 어떤 태그도 들어와선 안된다. br이나 p태�
 ul을 ol로 바꾸면 숫자 순서 
 
 
-
 #dl
 definition list. 용어에 대한 리스트
 
@@ -72,5 +71,15 @@ definition title 용어에 대한 타이틀
 #dd
 용어에 대한 정의 및 설명 또는 제목
  
+```
 
+<dl>
+  <dt>latte</dt>
+  <dd>커피에 우유를 넣은 차</dd>
+  <dt>latte</dt>
+  <dd>커피에 우유를 넣은 차</dd>
+  <dt>latte</dt>
+  <dd>커피에 우유를 넣은 차</dd>
+</dl>
+```
 
