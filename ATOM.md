@@ -1,6 +1,10 @@
+
 <html lang="en">
-<meta charset="euc-kr"         속성
+
+<meta charset="euc-kr"
+         
         속성   value.값
+
 
 # p
 단락 나누기
