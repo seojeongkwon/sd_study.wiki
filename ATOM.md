@@ -1,8 +1,8 @@
 
 
 
-  <html lang="en">
-  <meta charset="euc-kr">
+  html lang="en"
+  meta charset="euc-kr"
          
         속성   value.값
 
