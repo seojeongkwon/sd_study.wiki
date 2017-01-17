@@ -16,8 +16,8 @@ img태그를 a태그로 감싸면  이미지를 누르면 사이트링크연결�
 
 width, height및 속성style은 유효하나
 style을 쓰는것을 추천한다.(http://www.w3schools.com/html/html_images.asp)
-<img src="html5.gif" alt="HTML5 Icon" style="width:128px;height:128px;">
-<img src="html5.gif" alt="HTML5 Icon" width="128" height="128">
+`<img src="html5.gif" alt="HTML5 Icon" style="width:128px;height:128px;">`
+`<img src="html5.gif" alt="HTML5 Icon" width="128" height="128">`
 alt는 문법적으로도 필요하지만 이미지를 볼수 없는 환경에서도 충분히 그 이미지에 대한 정보를 제공해 주어야 하기 때문.
 
 ### usemap
