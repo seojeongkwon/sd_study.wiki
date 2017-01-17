@@ -1,9 +1,10 @@
 
 #summary
 테이블 제목 설명
+필수속성X
 
 #caption
-표 제목, 이름 
+표 제목, 이름. 필수항목 
 
 #tr
 table row 표안의 행 
