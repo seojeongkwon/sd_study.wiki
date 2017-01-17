@@ -25,7 +25,10 @@ tfoot을 맨위로 올리면 브라우저상으로는 변화가 없고 그대로
  
 #rowspan 행합치기(위아래) 
 
-#scope="col" th만 scope를 걸어줌. 해당되는 헤드를 읽고 바디를 읽음. col은 밑으로 row는 옆으로
-      ="row"
+#scope="col" ="row"
+scope를 걸어줌. 해당되는 헤드를 읽고 바디를 읽음. col은 밑으로 row는 옆으로
+
 #scope="colgroup"
-# headers id값
+
+# headers 
+id값
