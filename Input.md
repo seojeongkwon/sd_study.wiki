@@ -45,6 +45,10 @@ input에 무조건 들어감. input항목들에 대한 양식을 표시해줌
 #legend
 input에 무조건 들어감. input항목들 제목, 설명
 
+input이 있으면 꼭 label이 존재해야하고 fieldset(input항목에 대한 설명이 들어있는것)으로 
+무조건 감싸줘야함 이게 양식이다!! 
+button에는 라벨 ㄴㄴ
+
 
 HTML5에
 color
