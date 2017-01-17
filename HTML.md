@@ -2,4 +2,5 @@
 * [[Text tag]]
 * [[Table]]
 * [[Input]]
-
+* [[link]]
+* [[entity]]
