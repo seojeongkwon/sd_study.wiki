@@ -8,9 +8,12 @@ local storage
 
 media(video, audio)
 
-이를 제외한 element 5% -->  div header footer article aside section nav(div로 감싸는게 아니라 nav로 감싸게 되어있다.)
+이를 제외한 element 5% -->  
+
+div header footer article aside section nav(div로 감싸는게 아니라 nav로 감싸게 되어있다.)
 
 -->element 태그들이 IE9 이하에선 작동이 안되기 때문에 아래를 스크립트하면 작동.
+
 `<!--[if lt IE 9]>
 <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></scpript>
 <![endif]-->`
