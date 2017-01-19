@@ -6,17 +6,17 @@
 
 
 ### element selector
-p{text-align: center; color: red;}
+`p{text-align: center; color: red;}`
 
 ### id selector
-#box{border:1px #f00 solid; width:100px; height:100px;}
+`#box{border:1px #f00 solid; width:100px; height:100px;}`
 
 ### class selector
-`.box{border:1px #f00 solid; height:100px; height:100px;}
+`.box{border:1px #f00 solid; height:100px; height:100px;}`
 
-p.box{border:1px #f00 solid; height:100px; height:100px;}
+`p.box{border:1px #f00 solid; height:100px; height:100px;}`
 
-<p class="box">안녕</p>`
+`<p class="box">안녕</p>`
 
 
 
