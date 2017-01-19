@@ -8,7 +8,7 @@ height는 값을 주지않으면 (없음)
 body{height:100%;}
 .box{border:1px #f00 solid; height:; height:100%;}
 </style>
-</head>
-<body>
+</head>`
+`<body>
   <div class="box"></div>
 </body>`
