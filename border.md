@@ -12,5 +12,5 @@ border-width:1px 2px 3px 4px; border-color:red blue green orange; border-style: 
 밑에만 없앨때
 
 `/*css3*/
-border-radius:10px(사각모서리에 라운드)
+border-radius:25px 25px 25px 25px / 25px 25px 25px 25px (사각모서리에 라운드)
 호환성이 낮다. css3라`
