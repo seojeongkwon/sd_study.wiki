@@ -10,8 +10,8 @@ width: auto는 나의 부모만큼.
 `<style>
      .menu{width:400px; height:200px, border:1px #f00 solid;}
      .inner{border:1px f00 solid; width:auto; margin:10px;}
-</style>
-<body>
+</style>`
+`<body>
 <div class="menu">
 <div class="inner">메뉴리스트</div>
 </div>
