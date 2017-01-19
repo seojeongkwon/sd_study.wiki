@@ -15,10 +15,10 @@ width: auto는 나의 부모만큼.
 <div class="menu">
 <div class="inner">메뉴리스트</div>
 </div>
-</body>
+</body>`
 
 menu에 width값은 절대값이고 값이 바뀔때마다 
 
-inner의 width값을 auto로 하면 inner에서 margin10px로 width가 자동으로 맞춰진다.`
+inner의 width값을 auto로 하면 inner에서 margin10px로 width가 자동으로 맞춰진다.
 
 
