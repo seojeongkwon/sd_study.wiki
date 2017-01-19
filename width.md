@@ -8,13 +8,21 @@ width: auto는 나의 부모만큼.
 --> 200px+auto 왼쪽에 바깥여백 200px + width값 auto`
 
 `<style>
+
      .menu{width:400px; height:200px, border:1px #f00 solid;}
+
      .inner{border:1px f00 solid; width:auto; margin:10px;}
+
 </style>`
+
 `<body>
+
 <div class="menu">
+
 <div class="inner">메뉴리스트</div>
+
 </div>
+
 </body>`
 
 menu에 width값은 절대값이고 값이 바뀔때마다 
