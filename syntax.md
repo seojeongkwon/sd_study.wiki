@@ -2,14 +2,23 @@
 
 선택자selector{속성:값; 속성:값;}
  
-                선언문
+               
 
 
 ### element selector
+p{text-align: center; color: red;}
 
-id selector
+### id selector
+#box{border:1px #f00 solid; width:100px; height:100px;}
 
-class selector
+### class selector
+`.box{border:1px #f00 solid; height:100px; height:100px;}
+
+p.box{border:1px #f00 solid; height:100px; height:100px;}
+
+<p class="box">안녕</p>`
+
+
 
 
 
