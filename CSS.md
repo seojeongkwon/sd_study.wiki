@@ -18,8 +18,13 @@ vertical-align
 line-height
 
 ### css 주석방식
-`/*주석*/
-`
+`/*주석*/`
+
+<div style="border:1px #f00 solid; width:200px; height:200px;"></div>
+              속성:값; 속성:값;
+id=주민등록번호같은
+class=직업군
+
 * [[width]]
 * [[height]]
 * [[margin]]
