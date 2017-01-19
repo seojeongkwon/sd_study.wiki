@@ -1,6 +1,6 @@
 ### `h1{color:blue; font-size:12px;}`
 
-선택자selector   속성 : 값   속성 : 값
+선택자selector{속성:값; 속성:값;}
  
                 선언문
 
