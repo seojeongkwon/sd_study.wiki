@@ -15,15 +15,15 @@ width: auto는 나의 부모만큼.
 
 </style>`
 
-`<body>
+`<body>`
 
-<div class="menu">
+`<div class="menu">`
 
-<div class="inner">메뉴리스트</div>
+`<div class="inner">메뉴리스트</div>`
 
-</div>
+`</div>`
 
-</body>`
+`</body>`
 
 menu에 width값은 절대값이고 값이 바뀔때마다 
 
