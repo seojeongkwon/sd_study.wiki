@@ -21,7 +21,7 @@ line-height
 `/*주석*/`
 
 
-
+* [[syntax]]
 * [[width]]
 * [[height]]
 * [[margin]]
