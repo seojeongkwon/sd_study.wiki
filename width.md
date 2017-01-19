@@ -3,6 +3,7 @@ width: auto는 나의 부모만큼.
 
 `#box{width:100%; height:100px; border:1px red solid; margin-left:200px;}
 --> 100%+200px(스크롤생김) 왼쪽에 바깥여백200px + width값 100%`
+
 `#box{width:auto; height:100px; border:1px red solid; margin-left:200px;}
 --> 200px+auto 왼쪽에 바깥여백 200px + width값 auto`
 
