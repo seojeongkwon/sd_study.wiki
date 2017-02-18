@@ -29,3 +29,4 @@ line-height
 * [[padding]]
 * [[border]]
 * [[background]]
+* [[gradation]]
