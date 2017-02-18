@@ -15,3 +15,10 @@ body{height:100%;}
 
 auto를 모르면 
 유지보수성이 떨어지고 깨짐.
+
+
+* max height 200px;
+text에 맞춰서 최대 200px까지 늘어난다. 
+
+* min height 200px;
+text가 없어도 최소 200px까지 맞춰져 있고 text가 그 이상으로 늘어나면 height도 늘어난다.
