@@ -30,3 +30,11 @@ menu에 width값은 절대값이고 값이 바뀔때마다
 inner의 width값을 auto로 하면 inner에서 margin10px로 width가 자동으로 맞춰진다.
 
 
+* max width 1024px;  
+1024px 이상으로 안커지고 이하로는 자유롭게 줄어든다.
+
+* min width 1024px; 
+최소 1024px부터 크기가 자유롭게 늘어난다. 1024px 이하로 줄이면 먹혀들어간다.
+
+
+
