@@ -31,4 +31,4 @@ line-height
 * [[background]]
 * [[gradation]]
 * [[float]]
-* [[inline/block]]
+* [[inline/block 1024]]
