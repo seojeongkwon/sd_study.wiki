@@ -9,12 +9,16 @@
 `p{text-align: center; color: red;}`
 
 ### id selector
+
+id선택자는 #을 사용
 `#box{border:1px #f00 solid; width:100px; height:100px;}`
 
 ### class selector
+
+class선택자는 .을 사용
 `.box{border:1px #f00 solid; height:100px; height:100px;}`
 
-`p.box{border:1px #f00 solid; height:100px; height:100px;}`
+`p .box{border:1px #f00 solid; height:100px; height:100px;}`
 
 `<p class="box">안녕</p>`
 
