@@ -17,11 +17,11 @@
                             x값  y값 
                            가로로 세로로 이동.
 
-  -background-position: right-top
-                        right-bottom
-                        left-top
-                        left-bottom
-                        center-center
+  -background-position: right top;                        
+                        right bottom;
+                        left top;
+                        left bottom;
+                        center center;
   -background-position: right:10px; bottom:10px;
                         오른쪽에서  10px 밑에서 10px 떨어짐.
 </pre>
